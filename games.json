@@ -1,0 +1,18 @@
+{
+  "games": [
+    { "id": "split-apart-v", "name": "SPLIT APART V", "tag": "Шутер, песочница и дуэли. ПК и VR", "age": 18, "kind": "game", "accent": "#C8372D",
+      "repo": "qusderlol-glitch/split-apart-v", "exe": "SplitApartV.exe", "dir": "AyumiGames\\SplitApartV",
+      "text": "Шесть мест, пять режимов, дуэли 1 на 1, четырнадцать стволов и два ножа. Каждый патрон, каждая гильза и каждая капля крови живут по законам физики.",
+      "facts": ["Волны, Зачистка, Оборона, Гонка оружия, Нашествие", "Дуэли 1 на 1 с другом: семь правил, есть и на ножах", "Проверка ПК и выбор качества, русский и английский"], "shots": 4 },
+    { "id": "ayumica", "name": "AYUMICA", "tag": "Город, где ты админ", "age": 16, "kind": "game", "accent": "#FF6EAA",
+      "repo": "qusderlol-glitch/ayumi-admin-city", "exe": "AdminCity.exe", "dir": "AyumiAdminCity",
+      "text": "Живой город три на три километра. Сотни жителей с семьями, работой и друзьями, преступники, полиция и твой ноутбук с Ayumi OS.",
+      "facts": ["Строй дома, школы и дороги", "Командуй городом из терминала", "Погода, метеориты и День города"], "shots": 4 },
+    { "id": "people-die", "name": "CODESYNTAX: PEOPLE DIE", "tag": "Ragdoll-песочница", "age": 18, "kind": "web", "accent": "#E07A1F",
+      "url": "https://qusderlol-glitch.github.io/codesyntax-people-die/",
+      "text": "Ловушки, боты и физика тел. У игры свой установщик, он лежит на её странице.", "facts": [], "shots": 0 },
+    { "id": "neon-sumo", "name": "НЕОН СУМО", "tag": "Дуэль для двоих в браузере", "age": 0, "kind": "web", "accent": "#35D0C8",
+      "url": "https://qusderlol-glitch.github.io/neon-sumo/",
+      "text": "Вытолкни друга с арены. Ничего не нужно скачивать, игра открывается в браузере.", "facts": [], "shots": 0 }
+  ]
+}
